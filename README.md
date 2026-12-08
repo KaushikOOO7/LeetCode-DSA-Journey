@@ -48,3 +48,15 @@ Every problem I solve is another step towards becoming a better programmer.
 ⭐ **Thanks for visiting my repository!**
 
 *Learn. Solve. Improve. Achieve.*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Sliding Window
+|  |
+| ------- |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+<!---LeetCode Topics End-->
