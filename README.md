@@ -64,6 +64,7 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
+| [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -72,4 +73,8 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
