@@ -65,16 +65,39 @@ Every problem I solve is another step towards becoming a better programmer.
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
