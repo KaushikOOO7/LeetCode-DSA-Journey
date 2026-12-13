@@ -56,6 +56,7 @@ Every problem I solve is another step towards becoming a better programmer.
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1844-replace-all-digits-with-characters](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |
