@@ -67,6 +67,7 @@ Every problem I solve is another step towards becoming a better programmer.
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
 | [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
+| [0724-find-pivot-index](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -105,5 +106,6 @@ Every problem I solve is another step towards becoming a better programmer.
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
