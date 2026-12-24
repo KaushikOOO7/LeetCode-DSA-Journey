@@ -108,4 +108,12 @@ Every problem I solve is another step towards becoming a better programmer.
 | ------- |
 | [0724-find-pivot-index](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
