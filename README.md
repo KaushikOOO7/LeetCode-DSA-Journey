@@ -83,6 +83,7 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -112,8 +113,17 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
