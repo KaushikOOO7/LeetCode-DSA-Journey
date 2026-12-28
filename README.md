@@ -70,6 +70,7 @@ Every problem I solve is another step towards becoming a better programmer.
 | [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0724-find-pivot-index](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0724-find-pivot-index) |
 | [1089-duplicate-zeros](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1089-duplicate-zeros) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
@@ -116,6 +117,7 @@ Every problem I solve is another step towards becoming a better programmer.
 | ------- |
 | [0319-bulb-switcher](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Brainteaser
 |  |
 | ------- |
