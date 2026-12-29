@@ -55,6 +55,7 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
+| [0443-string-compression](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0443-string-compression) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1844-replace-all-digits-with-characters](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
@@ -135,6 +136,7 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0443-string-compression](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0443-string-compression) |
 | [1089-duplicate-zeros](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1089-duplicate-zeros) |
 | [2460-apply-operations-to-an-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
