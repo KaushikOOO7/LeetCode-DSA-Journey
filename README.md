@@ -68,6 +68,7 @@ Every problem I solve is another step towards becoming a better programmer.
 | [0049-group-anagrams](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0049-group-anagrams) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0136-single-number](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0189-rotate-array) |
 | [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0724-find-pivot-index](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0724-find-pivot-index) |
 | [1089-duplicate-zeros](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1089-duplicate-zeros) |
@@ -117,6 +118,7 @@ Every problem I solve is another step towards becoming a better programmer.
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -136,6 +138,7 @@ Every problem I solve is another step towards becoming a better programmer.
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0189-rotate-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0443-string-compression) |
 | [1089-duplicate-zeros](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1089-duplicate-zeros) |
 | [2460-apply-operations-to-an-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/2460-apply-operations-to-an-array) |
