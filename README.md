@@ -71,6 +71,7 @@ Every problem I solve is another step towards becoming a better programmer.
 | [0189-rotate-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0189-rotate-array) |
 | [0347-top-k-frequent-elements](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0724-find-pivot-index](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0724-find-pivot-index) |
+| [0867-transpose-matrix](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0867-transpose-matrix) |
 | [1089-duplicate-zeros](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
@@ -145,5 +146,10 @@ Every problem I solve is another step towards becoming a better programmer.
 ## Simulation
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0867-transpose-matrix) |
 | [2460-apply-operations-to-an-array](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/2460-apply-operations-to-an-array) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/KaushikOOO7/LeetCode-DSA-Journey/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
